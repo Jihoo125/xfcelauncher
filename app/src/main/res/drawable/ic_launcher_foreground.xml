@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Classic XFCE-inspired minimalist mouse silhouette + desktop frame -->
+    <path
+        android:fillColor="#E8EEF4"
+        android:pathData="M34,66 C34,51 44,41 58,41 C68,41 75,47 77,55 C81,56 84,59 84,63 C84,67 80,69 75,69 L40,69 C36,69 34,68 34,66 Z" />
+    <!-- Ear -->
+    <path
+        android:fillColor="#3584E4"
+        android:pathData="M56,43 C54,35 61,30 66,34 C70,37 68,44 62,45 Z" />
+    <!-- Eye -->
+    <path
+        android:fillColor="#1E252D"
+        android:pathData="M73,57 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+    <!-- Tail -->
+    <path
+        android:strokeColor="#E8EEF4"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M36,66 C26,66 23,58 29,52 C33,48 28,43 24,44" />
+    <!-- Subtle XFCE 4 accent underline -->
+    <path
+        android:fillColor="#3584E4"
+        android:pathData="M32,75h44v3h-44z" />
+</vector>

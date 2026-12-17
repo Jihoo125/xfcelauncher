@@ -1,0 +1,2 @@
+-keep class com.jihoo125.xfcelauncher.data.db.** { *; }
+-keep class com.jihoo125.xfcelauncher.data.model.** { *; }

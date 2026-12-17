@@ -2,6 +2,16 @@
 
 A functional Android HOME launcher inspired by the classic **Linux XFCE 4** desktop environment, built with **Kotlin**, **Jetpack Compose**, **Room**, **DataStore**, and Android's native system APIs.
 
+## Screenshots
+
+| Desktop & Panel | Whisker Menu | Thunar File Manager |
+| :---: | :---: | :---: |
+| ![Desktop](screenshots/01-desktop.png) | ![Whisker Menu](screenshots/02-whisker-menu.png) | ![Thunar File Manager](screenshots/03-file-manager.png) |
+
+| XFCE Settings Manager | Clock & Calendar Popup | Window & Task Switcher |
+| :---: | :---: | :---: |
+| ![XFCE Settings](screenshots/04-settings.png) | ![Calendar Popup](screenshots/05-calendar-popup.png) | ![Task Switcher](screenshots/06-task-switcher.png) |
+
 ## Features
 
 - **Authentic XFCE 4 Desktop Environment**
